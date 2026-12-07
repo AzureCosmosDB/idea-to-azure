@@ -76,7 +76,12 @@ h2{color:var(--brand)}
 .next{padding-top:94px;padding-bottom:28px}
 .next-card{border:1px solid #8ed4ff;border-radius:16px;padding:76px 30px 58px;text-align:center;background:var(--panel);box-shadow:0 8px 22px #163a571f}
 .next-card h2{font-size:40px;margin:0 0 30px}
-.next-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:40px}
+.next-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px;margin:0 auto 40px;gap:24px}
+.next-card abbr{text-decoration:none}
+.cohort-history{margin-top:20px;padding:20px clamp(20px,4vw,48px);background:#f3f4f5;border:1px solid #d5d8dc;border-radius:16px;color:#4b5057}
+.cohort-history h3{margin:0 0 10px;font-size:14px;font-weight:600}
+.history-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px}
+.history-row strong{font-size:19px}
 .fact{display:flex;flex-direction:column;align-items:center;gap:6px}
 .fact-label{font-size:13px;color:var(--muted);font-weight:600}
 .fact-value{font-weight:700;font-size:22px;max-width:260px}
